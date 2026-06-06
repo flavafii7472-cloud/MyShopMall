@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - Ghana Mall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>🏪 Ghana Mall</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="search.html" class="active">Search</a></li>
+            </ul>
+            <div class="nav-right">
+                <input type="text" placeholder="Quick search..." class="search-box">
+                <button class="cart-btn">🛒 Cart (0)</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Search Products</h1>
+        <p>Find What You're Looking For</p>
+    </div>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="search-container">
+            <div class="advanced-search">
+                <h2>Advanced Search</h2>
+                
+                <form class="search-form">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Enter keywords..." class="main-search-input">
+                        <button type="submit" class="search-submit-btn">🔍 Search</button>
+                    </div>
+
+                    <div class="search-filters">
+                        <div class="filter-group">
+                            <label>Category</label>
+                            <select>
+                                <option>All Categories</option>
+                                <option>Textiles & Fabric</option>
+                                <option>Beauty & Care</option>
+                                <option>Food & Beverages</option>
+                                <option>Artisan Crafts</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label>Price Range</label>
+                            <div class="price-range">
+                                <input type="number" placeholder="Min" min="0">
+                                <span>-</span>
+                                <input type="number" placeholder="Max">
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <label>Rating</label>
+                            <select>
+                                <option>All Ratings</option>
+                                <option>⭐⭐⭐⭐⭐ (5 stars)</option>
+                                <option>⭐⭐⭐⭐ (4+ stars)</option>
+                                <option>⭐⭐⭐ (3+ stars)</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label>Availability</label>
+                            <select>
+                                <option>All</option>
+                                <option>In Stock</option>
+                                <option>On Sale</option>
+                                <option>New Arrivals</option>
+                            </select>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Popular Searches -->
+            <div class="popular-searches">
+                <h3>Popular Searches</h3>
+                <div class="search-tags">
+                    <a href="#" class="search-tag">Kente Cloth</a>
+                    <a href="#" class="search-tag">Shea Butter</a>
+                    <a href="#" class="search-tag">Cocoa</a>
+                    <a href="#" class="search-tag">Wooden Crafts</a>
+                    <a href="#" class="search-tag">Beads</a>
+                    <a href="#" class="search-tag">Cashews</a>
+                    <a href="#" class="search-tag">Batik Fabric</a>
+                    <a href="#" class="search-tag">Honey</a>
+                    <a href="#" class="search-tag">Jewelry</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Results Preview -->
+    <section class="search-results">
+        <h2>Latest Products</h2>
+        <div class="results-grid">
+            <div class="result-card">
+                <img src="assets/images/product1.jpg" alt="Product">
+                <h4>Premium Kente Cloth</h4>
+                <p class="result-price">GHS 250</p>
+                <div class="result-rating">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="result-card">
+                <img src="assets/images/product2.jpg" alt="Product">
+                <h4>Organic Shea Butter</h4>
+                <p class="result-price">GHS 45</p>
+                <div class="result-rating">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="result-card">
+                <img src="assets/images/product3.jpg" alt="Product">
+                <h4>Premium Cocoa Powder</h4>
+                <p class="result-price">GHS 80</p>
+                <div class="result-rating">⭐⭐⭐⭐</div>
+            </div>
+            <div class="result-card">
+                <img src="assets/images/product4.jpg" alt="Product">
+                <h4>Handmade Wooden Stool</h4>
+                <p class="result-price">GHS 150</p>
+                <div class="result-rating">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="result-card">
+                <img src="assets/images/product5.jpg" alt="Product">
+                <h4>Beaded Jewelry Set</h4>
+                <p class="result-price">GHS 85</p>
+                <div class="result-rating">⭐⭐⭐⭐</div>
+            </div>
+            <div class="result-card">
+                <img src="assets/images/product6.jpg" alt="Product">
+                <h4>Premium Roasted Cashews</h4>
+                <p class="result-price">GHS 65</p>
+                <div class="result-rating">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Navigation -->
+    <section class="search-categories">
+        <h2>Browse by Category</h2>
+        <div class="category-list">
+            <a href="products.html" class="category-link">Textiles & Fabric</a>
+            <a href="products.html" class="category-link">Beauty & Care</a>
+            <a href="products.html" class="category-link">Food & Beverages</a>
+            <a href="products.html" class="category-link">Artisan Crafts</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Ghana Mall</h4>
+                <p>Your trusted online marketplace for authentic Ghanaian products.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>📧 Email: info@ghanamall.com</p>
+                <p>📱 Phone: +233 123 456 789</p>
+                <p>📍 Location: Accra, Ghana</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Ghana Mall. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

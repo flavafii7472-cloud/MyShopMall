@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> MyShop Mall - Ecommerce Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="import" href="footer.html" id="components-link" style="display:none;">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2> MyShop Mall</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="search.html">Search</a></li>
+            </ul>
+            <div class="nav-right">
+                <input type="text" placeholder="Quick search..." class="search-box">
+                <button class="cart-btn">🛒 Cart (0)</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to MyShop Mall</h1>
+            <p>Your Ultimate Shopping Destination</p>
+            <button class="cta-btn">Shop Now</button>
+        </div>
+        <img src="assets/images/hero-image.jpg" alt="Hero Banner" class="hero-img">
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured">
+        <h2>Featured Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="assets/images/product1.jpg" alt="Cloth" class="product-img">
+                <h3>Premium Kente Cloth</h3>
+                <p>Traditional Ghanaian fabric</p>
+                <p class="price">GHS 250</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/product2.jpg" alt="Shea Butter" class="product-img">
+                <h3>Organic Shea Butter</h3>
+                <p>Pure natural product</p>
+                <p class="price">GHS 45</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/product3.jpg" alt="Cocoa" class="product-img">
+                <h3>Premium Cocoa</h3>
+                <p>100% pure Ghanaian cocoa</p>
+                <p class="price">GHS 80</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/product4.jpg" alt="Artisan Crafts" class="product-img">
+                <h3>Artisan Crafts</h3>
+                <p>Handmade wooden items</p>
+                <p class="price">GHS 150</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <h2>Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="assets/images/category-textiles.jpg" alt="Textiles" class="category-img">
+                <h3>Textiles & Fabric</h3>
+            </div>
+            <div class="category-card">
+                <img src="assets/images/category-beauty.jpg" alt="Beauty" class="category-img">
+                <h3>Beauty & Care</h3>
+            </div>
+            <div class="category-card">
+                <img src="assets/images/category-food.jpg" alt="Food" class="category-img">
+                <h3>Food & Beverages</h3>
+            </div>
+            <div class="category-card">
+                <img src="assets/images/category-crafts.jpg" alt="Crafts" class="category-img">
+                <h3>Artisan Crafts</h3>
+            </div>
+        </div>
+    </section>
+    <site-footer></site-footer>
+</body>
+</html>

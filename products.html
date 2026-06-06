@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - MyShop Mall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2> MyShop Mall</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="search.html">Search</a></li>
+            </ul>
+            <div class="nav-right">
+                <input type="text" placeholder="Quick search..." class="search-box">
+                <button class="cart-btn">🛒 Cart (0)</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Our Products</h1>
+        <p>Explore Our Collection of Authentic Ghanaian Products</p>
+    </div>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="filter-container">
+            <h3>Filter by Category</h3>
+            <div class="filter-options">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Textiles</button>
+                <button class="filter-btn">Beauty</button>
+                <button class="filter-btn">Food</button>
+                <button class="filter-btn">Crafts</button>
+            </div>
+            <div class="sort-container">
+                <label>Sort by:</label>
+                <select class="sort-select">
+                    <option>Latest</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Most Popular</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="all-products">
+        <div class="products-container">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/images/product1.jpg" alt="Premium Kente Cloth">
+                    <span class="badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3>Premium Kente Cloth</h3>
+                    <p class="category">Textiles & Fabric</p>
+                    <p class="description">Authentic hand-woven Kente cloth with traditional patterns. Perfect for special occasions.</p>
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐ (156 reviews)
+                    </div>
+                    <p class="price">GHS 250</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/images/product2.jpg" alt="Organic Shea Butter">
+                    <span class="badge">Hot</span>
+                </div>
+                <div class="product-info">
+                    <h3>Organic Shea Butter</h3>
+                    <p class="category">Beauty & Care</p>
+                    <p class="description">Pure, unrefined shea butter from Northern Ghana. Great for skin and hair care.</p>
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐ (234 reviews)
+                    </div>
+                    <p class="price">GHS 45</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/images/product3.jpg" alt="Premium Cocoa">
+                </div>
+                <div class="product-info">
+                    <h3>Premium Cocoa Powder</h3>
+                    <p class="category">Food & Beverages</p>
+                    <p class="description">100% pure Ghanaian cocoa powder. No added sugar or additives.</p>
+                    <div class="rating">
+                        ⭐⭐⭐⭐ (89 reviews)
+                    </div>
+                    <p class="price">GHS 80</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/images/product4.jpg" alt="Wooden Crafts">
+                </div>
+                <div class="product-info">
+                    <h3>Handmade Wooden Stool</h3>
+                    <p class="category">Artisan Crafts</p>
+                    <p class="description">Traditional Asante wooden stool, hand-carved by skilled artisans.</p>
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐ (45 reviews)
+                    </div>
+                    <p class="price">GHS 150</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/images/product5.jpg" alt="Beaded Jewelry">
+                    <span class="badge">Sale</span>
+                </div>
+                <div class="product-info">
+                    <h3>Beaded Jewelry Set</h3>
+                    <p class="category">Artisan Crafts</p>
+                    <p class="description">Beautiful beaded necklace and bracelet set with traditional patterns.</p>
+                    <div class="rating">
+                        ⭐⭐⭐⭐ (67 reviews)
+                    </div>
+                    <p class="price">
+                        <span class="original">GHS 120</span>
+                        <span class="sale-price">GHS 85</span>
+                    </p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/images/product6.jpg" alt="Cashew Nuts">
+                </div>
+                <div class="product-info">
+                    <h3>Premium Roasted Cashews</h3>
+                    <p class="category">Food & Beverages</p>
+                    <p class="description">Freshly roasted cashew nuts from Ghana's farms. Perfect snack.</p>
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐ (123 reviews)
+                    </div>
+                    <p class="price">GHS 65</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/images/product7.jpg" alt="Batik Fabric">
+                </div>
+                <div class="product-info">
+                    <h3>Colorful Batik Fabric</h3>
+                    <p class="category">Textiles & Fabric</p>
+                    <p class="description">Vibrant batik-printed cotton fabric. Perfect for clothing and décor.</p>
+                    <div class="rating">
+                        ⭐⭐⭐⭐ (91 reviews)
+                    </div>
+                    <p class="price">GHS 95</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/images/product8.jpg" alt="Honey">
+                </div>
+                <div class="product-info">
+                    <h3>Raw Honey</h3>
+                    <p class="category">Food & Beverages</p>
+                    <p class="description">100% pure, raw honey from Ghanaian beekeepers. No processing.</p>
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐ (178 reviews)
+                    </div>
+                    <p class="price">GHS 55</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Load More Button -->
+    <section class="load-more-section">
+        <button class="load-more-btn">Load More Products</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About MyShop Mall</h4>
+                <p>Your trusted online marketplace for authentic Ghanaian products.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="search.html">Search</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>📧 Email: info@MyShopMall.com</p>
+                <p>📱 Phone: +233 123 456 789</p>
+                <p>📍 Location: Accra, Ghana</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MyShop Mall. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
